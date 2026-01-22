@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R. Manoj Kumar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Hero Section -->
+  <header id="hero">
+    <h1>R. Manoj Kumar</h1>
+    <h2>CSE Student</h2>
+    <p>Aspiring about Cloud Computing and Full Stack</p>
+    <img src="images/profile.jpg" alt="Profile Photo" width="150">
+  </header>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am currently a 2nd-year CSE student at St. Joseph’s College of Engineering, passionate about cloud computing and full-stack development. I have earned 13 badges and certificates from AWS, Google, and other platforms. I am proficient in Python, SQL, and have foundational knowledge in Java, C, and web technologies. I enjoy building impactful projects and learning emerging technologies.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>SQL</li>
+      <li>Java</li>
+      <li>C</li>
+      <li>CSS</li>
+      <li>MySQL</li>
+      <li>MongoDB</li>
+      <li>AWS</li>
+      <li>GitHub</li>
+      <li>Communication, Teamwork, Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- Project: Alumni Connect -->
+  <section id="projects">
+    <h2>Project</h2>
+    <div class="project-card">
+      <h3>Alumni Connect – Networking Platform</h3>
+      <img src="images/alumni_connect.png" alt="Alumni Connect Project" width="300">
+      <p>A web-based platform connecting students with alumni for mentorship, career guidance, networking, and referral-based job opportunities.</p>
+      <p><strong>Key Features:</strong></p>
+      <ul>
+        <li>Search and filter alumni by field, experience, and location</li>
+        <li>Mentorship request system</li>
+        <li>Referral-driven job opportunities</li>
+        <li>Dashboard for tracking interactions and achievements</li>
+        <li>Secure and user-friendly interface</li>
+      </ul>
+      <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Bootstrap, MongoDB, GitHub</p>
+    </div>
+  </section>
+
+  <!-- Certifications & Badges -->
+  <section id="certifications">
+    <h2>Certifications & Badges</h2>
+    <ul>
+      <li>AWS Cloud Quest – Cloud Practitioner (Trained)</li>
+      <li>AWS Educate – Cloud Computing 101 (Trained)</li>
+      <li>Google Data Analysis Foundation</li>
+      <li>Python Foundation (Infosys)</li
